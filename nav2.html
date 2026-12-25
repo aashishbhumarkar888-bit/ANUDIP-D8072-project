@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar 2</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #dce3ec;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      padding: 20px 10%;
+      background-color: #24252a;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin-right: 30px;
+    }
+
+    .nav-links a {
+      color: #edf0f1;
+      text-decoration: none;
+      font-size: 15px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0088a9;
+    }
+
+    .btn {
+      padding: 9px 25px;
+      background-color: #0088a9;
+      color: #edf0f1;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: rgba(0, 136, 169, 0.8);
+    }
+
+    .logo {
+      margin-left: auto; /* Pushes the logo to the far right */
+      color: #edf0f1;
+      font-weight: bold;
+      font-size: 18px;
+      letter-spacing: 1px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+    <a href="#"><button class="btn">Contact</button></a>
+    <a href="#" class="logo">LOGOBAKERY</a>
+  </header>
+
+</body>
+</html>
